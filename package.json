@@ -4,8 +4,9 @@
     "private": true,
     "description": "A collection of small integrations for Miniflux",
     "scripts": {
-        "build": "npm run build:bluesky",
-        "build:bluesky": "node integrations/bluesky/build.mjs"
+        "build": "npm run build:bluesky && npm run build:markdown-link",
+        "build:bluesky": "node integrations/bluesky/build.mjs",
+        "build:markdown-link": "node integrations/markdown-link/build.mjs"
     },
     "devDependencies": {
         "@xmldom/xmldom": "^0.9.12"
