@@ -9,6 +9,7 @@ Make Miniflux a little more enjoyable to use without ignoring its core mindset.
 | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | **[Bluesky](https://nikooozzz.github.io/miniflux-integrations/bluesky.js)**             | Share articles directly to Bluesky with their title and original URL. |
 | **[Copy Markdown](https://nikooozzz.github.io/miniflux-integrations/markdown-link.js)** | Copy an article as a Markdown-formatted link.                         |
+| **[X](https://nikooozzz.github.io/miniflux-integrations/x.js)**                         | Share articles directly to X with their title and original URL.       |
 
 More integrations may find their way here over time!
 
